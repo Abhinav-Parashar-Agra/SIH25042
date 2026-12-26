@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#092e50">
+<meta name="description" content="Explore fish COI reads, assignments, molecular groups and biodiversity across marine samples. A private SIH25042 prototype.">
+<title>AquaMOTU · Marine eDNA</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%230171cf'/%3E%3Cpath d='M5 19 Q13 11 20 19 T35 19 M6 25 Q13 17 20 25 T34 25' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="#overview" aria-label="AquaMOTU overview">
+  <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+    <defs><linearGradient id="sea" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#00cfc4"/><stop offset="1" stop-color="#0767dc"/></linearGradient></defs>
+    <circle fill="url(#sea)" cx="20" cy="20" r="19"/>
+    <g stroke="white" stroke-width="2.5" stroke-linecap="round"><path d="M7 15Q13 9 20 15T33 15M7 21Q13 15 20 21T33 21M8 27Q14 21 20 27T32 27"/></g>
+  </svg>AquaMOTU</a>
+  <nav aria-label="Sections"><a href="#overview">Overview</a><a href="#taxonomy">Taxonomy</a><a href="#compare">Compare sites</a><a href="#methods">Methods</a></nav>
+  <div class="actions"><button data-act="export" id="export">Export</button><button class="primary" data-act="new" id="upload">New analysis</button></div>
+</div></header>
+<main class="wrap" id="app" aria-live="polite"><div class="loading">Loading the example survey…</div></main>
+<footer class="wrap"><span>AquaMOTU &nbsp; / &nbsp; SIH25042</span><span>Marine fish COI prototype &nbsp; · &nbsp; Local analysis</span></footer>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div id="tip" role="tooltip" hidden></div><div id="toast" role="status" hidden></div>
+<div id="printout"></div>
+<script src="panel.js"></script>
+<script src="model.js"></script>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body></html>
